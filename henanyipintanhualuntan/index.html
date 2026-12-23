@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>河南一品探花论坛_中原精英交流社区_河南同城活动讨论</title>
+<meta name="description" content="河南一品探花论坛是面向河南本地用户的交流社区，涵盖同城活动、文化话题、生活分享与网友讨论，注册即可参与主题交流与内容互动。">
+<meta name="keywords" content="河南一品探花论坛,中原交流社区,河南同城论坛,河南网友讨论社区">
+<meta name="author" content="河南一品探花论坛">
+<meta property="og:title" content="河南一品探花论坛_中原精英交流社区_河南同城活动讨论">
+<meta property="og:description" content="河南一品探花论坛是面向河南本地用户的交流社区，涵盖同城活动、文化话题、生活分享与网友讨论。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4d5c;
+  --brand-deep:#143842;
+  --brand-light:#2f7d8c;
+  --accent:#d9822b;
+  --accent-soft:#f5c98a;
+  --ink:#16232a;
+  --ink-soft:#4a5b63;
+  --line:#dfe7ea;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(20,56,66,.10);
+  --shadow-hover:0 14px 40px rgba(20,56,66,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button,input,select,textarea{font-family:inherit;font-size:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== 顶部信息条 ===== */
+.topbar{
+  background:var(--brand-deep);color:#cfe6ec;font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff;font-weight:600}
+
+/* ===== 头部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;color:var(--brand);
+  font-size:1.05rem;line-height:1;
+}
+.main-nav{flex:1 1 auto}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a.is-active{background:#e8f2f4;color:var(--brand-deep)}
+.main-nav a.is-active{box-shadow:inset 0 -2px 0 var(--accent)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;border:0;border-radius:10px;padding:.6rem 1.15rem;
+  font-weight:600;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.header-cta:hover{filter:brightness(1.1);transform:translateY(-1px)}
+
+/* ===== 英雄区 ===== */
+.hero{
+  position:relative;color:#eaf5f8;overflow:hidden;
+  background:linear-gradient(135deg,#12333d 0%,#1f4d5c 52%,#2f7d8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,130,43,.30),transparent 46%),
+    radial-gradient(circle at 10% 88%,rgba(47,125,140,.55),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;
+  align-items:center;padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);color:#fff;margin-bottom:.8rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero-lead{font-size:1.03rem;color:#cbe3e9;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;
+  padding:.24rem .8rem;font-size:.82rem;color:#d8ecf1;background:rgba(255,255,255,.06);
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.72rem 1.4rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{background:#e99543;transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,130,43,.36)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eaf5f8;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.2rem}
+.hero-stats b{display:block;font-size:1.6rem;color:#fff;letter-spacing:.02em}
+.hero-stats span{font-size:.82rem;color:#a9cbd4}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+}
+.hero-figure img{width:100%;height:340px;object-fit:cover}
+
+/* ===== 通用区块 ===== */
+.section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-light);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);font-size:.98rem;margin-bottom:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 概览卡片 ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.25rem;transition:.25s;box-shadow:var(--shadow);
+}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d6dd}
+.feature-card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#e8f2f4;color:var(--brand);font-size:1.15rem;margin-bottom:.8rem;
+}
+.feature-card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.feature-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ===== 主题筛选 ===== */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa8ae}
+.search-hint{font-size:.85rem;color:var(--ink-soft);min-height:1.4em;margin:0 0 1rem}
+
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;box-shadow:var(--shadow);
+}
+.topic-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.topic-thumb{position:relative;overflow:hidden}
+.topic-thumb img{width:100%;height:170px;object-fit:cover;transition:transform .5s}
+.topic-card:hover .topic-thumb img{transform:scale(1.06)}
+.topic-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,56,66,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.topic-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.topic-body h3{font-size:1.02rem;color:var(--brand-deep);margin:0}
+.topic-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.topic-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#7b8b92;gap:.5rem;flex-wrap:wrap}
+.topic-acts{display:flex;gap:.5rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.is-liked{background:#fdf0e0;border-color:var(--accent);color:#a35d10;font-weight:600}
+.act.is-saved{background:#e7f3f5;border-color:var(--brand-light);color:var(--brand);font-weight:600}
+.empty-state{
+  display:none;text-align:center;color:var(--ink-soft);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block}
+
+/* ===== 数据 / 榜单 ===== */
+.board-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem}
+.board{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.board h3{color:var(--brand-deep);font-size:1.08rem}
+.rank-list li{
+  display:flex;gap:.9rem;align-items:flex-start;padding:.72rem 0;
+  border-bottom:1px solid #eef3f5;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{
+  flex:0 0 1.7rem;height:1.7rem;border-radius:8px;display:grid;place-items:center;
+  font-size:.82rem;font-weight:700;background:#e8f2f4;color:var(--brand);
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--accent);color:#2a1a06}
+.rank-list li:nth-child(2) .rank-no{background:var(--accent-soft);color:#5a3a08}
+.rank-list li:nth-child(3) .rank-no{background:#cfe4e8;color:var(--brand-deep)}
+.rank-list strong{display:block;font-size:.94rem;color:var(--ink)}
+.rank-list em{font-style:normal;font-size:.82rem;color:#7b8b92}
+.stat-list li{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px dashed #e6eef1;font-size:.92rem}
+.stat-list li:last-child{border-bottom:0}
+.stat-list span{color:var(--ink-soft)}
+.stat-list b{color:var(--brand);font-variant-numeric:tabular-nums}
+
+/* ===== 资讯图文 ===== */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.25s;box-shadow:var(--shadow);
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-item img{width:100%;height:100%;min-height:130px;object-fit:cover}
+.news-text{padding:1rem 1.1rem 1.1rem .2rem}
+.news-text h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.35rem}
+.news-text p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.news-date{font-size:.78rem;color:#8998a0;display:block;margin-top:.5rem}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3f9fa}
+.faq-q i{font-style:normal;color:var(--brand-light);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* ===== 加入 / 投稿 ===== */
+.join-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand-light));
+  color:#eaf5f8;border-radius:20px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  box-shadow:0 18px 46px rgba(20,56,66,.24);
+}
+.join-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.join-band p{color:#c6dfe6;margin-bottom:0;font-size:.96rem}
+.join-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.join-form input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:10px;padding:.72rem 1rem;
+}
+.join-form input::placeholder{color:#a9cbd4}
+.join-form button{
+  background:var(--accent);color:#2a1a06;border:0;border-radius:10px;
+  padding:.72rem 1.3rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.join-form button:hover{background:#e99543;transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:var(--accent-soft);margin-top:.6rem;min-height:1.3em}
+
+/* ===== 页脚 ===== */
+.site-footer{background:var(--brand-deep);color:#b8d3da;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#9dc0c9;margin:0 0 .8rem}
+.site-footer li{padding:.28rem 0}
+.site-footer a{font-size:.88rem;color:#b8d3da;transition:.2s}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.8rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb2bb;
+}
+
+/* ===== 悬浮控件 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;line-height:1;
+  box-shadow:0 10px 26px rgba(20,56,66,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-light)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;z-index:100;display:grid;place-items:center;
+  background:rgba(16,36,44,.62);padding:1.2rem;
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.show{opacity:1;visibility:visible}
+.modal-panel{
+  background:#fff;border-radius:16px;width:min(520px,100%);
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  transform:translateY(12px);transition:.25s;
+}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{color:var(--brand-deep);font-size:1.15rem;margin-bottom:.6rem}
+.modal-panel p{font-size:.92rem;color:var(--ink-soft)}
+.modal-panel textarea,.modal-panel input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;margin-bottom:.8rem;
+}
+.modal-panel textarea{min-height:6rem;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.modal-actions button{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem 1.1rem;
+  cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.modal-actions button.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.modal-actions button:hover{filter:brightness(.96)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.4rem}
+  .hero-figure img{height:260px}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .board-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .join-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;display:none;border-top:1px solid var(--line);
+    margin-top:.5rem;padding-top:.5rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-cta{order:3;flex:1 1 100%;margin-top:.4rem;text-align:center}
+  .hero-stats{gap:1.3rem}
+  .section{padding:2.6rem 0}
+  .topic-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:170px}
+  .news-text{padding:0 1.1rem 1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .join-band{padding:1.7rem}
+}
+@media (max-width:420px){
+  .feature-grid{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>河南一品探花论坛 · 中原地区网友日常交流与内容分享</span>
+    <span>今天是 <strong>2026年12月3日</strong> · 社区在线人数 <strong id="onlineNum">2,486</strong></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="河南一品探花论坛 首页">
+      <span class="logo-mark" aria-hidden="true">品</span>
+      <span>河南一品探花论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="is-active">社区概览</a></li>
+        <li><a href="#topics">热门主题</a></li>
+        <li><a href="#board">社区榜单</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">注册加入</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openReport">意见反馈</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--accent-soft)">HENAN YIPIN TANHUA FORUM</span>
+        <h1 id="heroTitle">河南一品探花论坛：<em>中原网友</em>的日常交流与话题分享地</h1>
+        <p class="hero-lead">河南一品探花论坛是一个扎根中原、面向河南本地用户的开放式交流社区。这里聚合同城活动信息、生活经验、文化见闻与兴趣话题讨论，帖子以真实感与可读性为先，鼓励每一位成员写出有内容、有温度、有细节的表达。</p>
+        <div class="hero-tags">
+          <span>同城活动</span>
+          <span>生活经验</span>
+          <span>文化见闻</span>
+          <span>兴趣讨论</span>
+          <span>新人引导</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">立即加入社区</a>
+          <a class="btn btn-ghost" href="#topics">浏览热门主题</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><b>18.6万</b><span>累计注册用户</span></div>
+          <div role="listitem"><b>42.3万</b><span>主题帖总数</span></div>
+          <div role="listitem"><b>268</b><span>活跃兴趣板块</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" width="900" height="600" alt="河南一品探花论坛会员在户外活动交流的场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区概览 -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About The Community</span>
+        <h2 id="introTitle">河南一品探花论坛是什么样的社区？</h2>
+        <p>河南一品探花论坛自创立以来，一直以“真实分享、友善讨论、开放包容”为社区基调。我们不做流量拉扯式的标题党，而是希望把讨论沉淀成可查、可读、可参考的内容资产，让中原地区的网友在同一个空间里找到同频的人。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>本地化话题</h3>
+          <p>围绕河南各地市的同城信息、出行建议与生活观察展开，讨论更贴近日常场景，读起来有代入感。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>内容质量优先</h3>
+          <p>鼓励较长篇幅的原创经验帖，重视细节与可操作性，回复区同样欢迎补充观点与不同看法。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">⊕</div>
+          <h3>新人友好引导</h3>
+          <p>为新成员提供发帖规范、板块说明与常见问题指引，注册后即可快速熟悉河南一品探花论坛的交流节奏。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>秩序与边界</h3>
+          <p>社区保持清晰的内容边界与举报反馈机制，对灌水、刷屏、误导性内容进行及时处理，维护讨论氛围。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门主题 -->
+  <section class="section alt-bg" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Trending Topics</span>
+        <h2 id="topicsTitle">河南一品探花论坛热门主题精选</h2>
+        <p>以下主题来自社区近期讨论热度较高的板块，涵盖同城活动、生活经验与文化见闻。可以通过标签筛选或搜索关键词，快速定位你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="主题标签筛选">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="activity">同城活动</button>
+        <button class="chip" data-filter="life">生活经验</button>
+        <button class="chip" data-filter="culture">文化见闻</button>
+        <button class="chip" data-filter="guide">新人指引</button>
+        <div class="search-box">
+          <label class="sr-only" for="topicSearch">搜索主题关键词</label>
+          <input id="topicSearch" type="search" placeholder="搜索主题关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="topic-grid" id="topicGrid">
+
+        <article class="topic-card" data-cat="activity" data-title="洛邑古城夜游路线实测">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛同城夜游主题帖配图" loading="lazy">
+            <span class="topic-tag">同城活动</span>
+          </div>
+          <div class="topic-body">
+            <h3>洛邑古城夜游路线实测：两天一夜怎么走更顺</h3>
+            <p>整理了一条适合周末两天完成的夜游动线，包含步行时长、人流高峰时段与几个相对安静的取景点，供第一次去的网友参考。</p>
+            <div class="topic-meta">
+              <span>发帖 · 豫西行者</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="128">128</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="life" data-title="郑州通勤租房经验">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛生活经验主题帖配图" loading="lazy">
+            <span class="topic-tag">生活经验</span>
+          </div>
+          <div class="topic-body">
+            <h3>郑州通勤租房经验谈：预算与时间如何取舍</h3>
+            <p>结合近三年的换租经历，聊聊地铁沿线与小区的实际体验，重点比较了通勤时间、生活配套与租金之间的关系。</p>
+            <div class="topic-meta">
+              <span>发帖 · 二七路观察</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="96">96</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="culture" data-title="洛阳博物馆观展笔记">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛文化见闻主题帖配图" loading="lazy">
+            <span class="topic-tag">文化见闻</span>
+          </div>
+          <div class="topic-body">
+            <h3>洛阳博物馆观展笔记：三条动线看懂的青铜与陶器</h3>
+            <p>把展馆分成三条参观动线，分别对应早期器物、汉唐风貌与复原陈列，适合时间有限的观众按顺序快速完成参观。</p>
+            <div class="topic-meta">
+              <span>发帖 · 河洛笔记</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="154">154</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="guide" data-title="新手如何在论坛发第一帖">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛新人指引主题帖配图" loading="lazy">
+            <span class="topic-tag">新人指引</span>
+          </div>
+          <div class="topic-body">
+            <h3>新手如何在河南一品探花论坛发出第一篇优质帖</h3>
+            <p>从标题写法到正文结构，说明什么样的帖子更容易获得回复，并给出几个常见误区的对照示例。</p>
+            <div class="topic-meta">
+              <span>发帖 · 社区小助手</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="73">73</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="activity" data-title="老城集市周末探访">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛周末集市探访帖配图" loading="lazy">
+            <span class="topic-tag">同城活动</span>
+          </div>
+          <div class="topic-body">
+            <h3>老城集市周末探访：摊主故事与手作小物记录</h3>
+            <p>一趟周末的走访见闻，记录了六个摊位的经营日常，也聊聊这类集市在同城交流中的独特作用。</p>
+            <div class="topic-meta">
+              <span>发帖 · 汴京散记</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="88">88</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="topic-card" data-cat="life" data-title="河南家常面食的一周做法">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="河南一品探花论坛生活经验帖中的面食主题配图" loading="lazy">
+            <span class="topic-tag">生活经验</span>
+          </div>
+          <div class="topic-body">
+            <h3>河南家常面食的一周做法：从和面到配菜的时间安排</h3>
+            <p>把一周的面食安排拆成可执行的时间表，兼顾工作日效率与周末的慢慢折腾，附上常见失败原因的整理。</p>
+            <div class="topic-meta">
+              <span>发帖 · 灶台边的春天</span>
+              <div class="topic-acts">
+                <button class="act like" aria-label="点赞此主题"><span aria-hidden="true">♡</span> <b data-count="121">121</b></button>
+                <button class="act save" aria-label="收藏此主题"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-state" id="emptyState">没有找到匹配的主题，换个关键词试试，或回到“全部”查看河南一品探花论坛的热门讨论。</p>
+    </div>
+  </section>
+
+  <!-- 榜单与数据 -->
+  <section class="section" id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Board</span>
+        <h2 id="boardTitle">社区榜单与活跃数据</h2>
+        <p>榜单与数据反映的是河南一品探花论坛近一个月的讨论热度与内容活跃度，每周更新一次，供浏览者了解社区当前的关注方向。</p>
+      </div>
+      <div class="board-grid">
+        <article class="board">
+          <h3>本月热度话题榜</h3>
+          <ul class="rank-list">
+            <li><span class="rank-no">1</span><div><strong>中原城市周末短途路线汇总</strong><em>同城活动 · 回复 436 · 收藏 812</em></div></li>
+            <li><span class="rank-no">2</span><div><strong>河南各地博物馆免费开放日时间整理</strong><em>文化见闻 · 回复 372 · 收藏 655</em></div></li>
+            <li><span class="rank-no">3</span><div><strong>秋冬季节通勤穿搭经验交流</strong><em>生活经验 · 回复 318 · 收藏 540</em></div></li>
+            <li><span class="rank-no">4</span><div><strong>新手发帖常见问题集中答疑</strong><em>新人指引 · 回复 274 · 收藏 488</em></div></li>
+            <li><span class="rank-no">5</span><div><strong>本地书店与阅读空间探访记录</strong><em>文化见闻 · 回复 231 · 收藏 402</em></div></li>
+          </ul>
+        </article>
+        <article class="board">
+          <h3>近 30 天社区数据</h3>
+          <ul class="stat-list">
+            <li><span>新增主题帖</span><b>13,860</b></li>
+            <li><span>新增回复</span><b>186,420</b></li>
+            <li><span>注册新用户</span><b>6,320</b></li>
+            <li><span>优质内容精选</span><b>412</b></li>
+            <li><span>日均在线用户</span><b>2,400+</b></li>
+            <li><span>内容审核通过率</span><b>97.8%</b></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section class="section alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community News</span>
+        <h2 id="newsTitle">河南一品探花论坛最近在聊什么</h2>
+        <p>这里汇总社区近期的内容动态与运营调整，帮助新老成员同步社区的最新变化。所有内容都围绕河南一品探花论坛的交流氛围与讨论质量展开。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1497436072909-f5e4be1713c0?auto=format&fit=crop&w=420&q=80" width="420" height="300" alt="河南一品探花论坛同城活动板块线下小聚记录配图" loading="lazy">
+          <div class="news-text">
+            <h3>同城活动板块新增“周末小聚”子话题</h3>
+            <p>为更方便地聚合线下小规模交流信息，同城活动板块新增周末小聚子话题，帖子可按人数、时长与集合方式做结构化填写。</p>
+            <span class="news-date">2026年12月1日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=420&q=80" width="420" height="300" alt="河南一品探花论坛内容质量提升计划配图" loading="lazy">
+          <div class="news-text">
+            <h3>内容质量提升计划：长帖鼓励机制上线</h3>
+            <p>对篇幅充实、信息密度高的原创帖增加推荐权重，精选内容会在首页与榜单中出现，鼓励更多成员写出有参考价值的经验。</p>
+            <span class="news-date">2026年11月26日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=420&q=80" width="420" height="300" alt="河南一品探花论坛新人指引手册配图" loading="lazy">
+          <div class="news-text">
+            <h3>新人指引手册更新至第三版</h3>
+            <p>补充了标题写法、图片版权说明与举报流程三个部分，新成员注册后的引导页也已同步更新，阅读路径更清晰。</p>
+            <span class="news-date">2026年11月19日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=420&q=80" width="420" height="300" alt="河南一品探花论坛文化见闻板块月度盘点配图" loading="lazy">
+          <div class="news-text">
+            <h3>文化见闻板块月度盘点：11 月精选十帖</h3>
+            <p>本月文化见闻板块共产生多篇高质量记录帖，内容涉及博物馆、老街走访与非遗手作体验，整理成精选十帖方便集中阅读。</p>
+            <span class="news-date">2026年11月12日</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于河南一品探花论坛的常见问答</h2>
+        <p>下面整理了新成员最常提出的几个问题，涉及注册、发帖与社区规则，点击标题即可展开查看完整说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">河南一品探花论坛需要付费才能注册吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>不需要。河南一品探花论坛对普通用户免费开放注册，提供邮箱或手机号两种验证方式。注册完成后即可浏览全部主题、参与回复与收藏，社区不会要求任何形式的入门费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手发帖有什么需要注意的地方？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>建议先选择合适的板块，标题把关键信息写清楚，正文尽量包含具体的时间、地点或经历细节。避免使用夸张表述与无关链接，这样帖子更容易被推荐，也更方便其他网友回应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区如何处理广告与不实信息？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>帖子和回复都会进入审核流程，对明显广告、重复刷屏与误导性表述进行拦截。成员也可以通过页面右下方的反馈入口提交举报，运营团队会在核实后作出处理并反馈结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在论坛发布线下活动信息吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>可以。涉及线下交流的信息建议发布在同城活动板块，并如实说明活动规模、举办时间与联系方式。为保障参与者安全，社区不支持任何要求预付费的线下活动信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">帖子被收藏或点赞后可以取消吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>可以。在主题卡片上再次点击点赞或收藏按钮即可取消，状态会即时变化。收藏主题会进入个人中心，方便后续查找，取消后将从收藏列表中移除。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join-band">
+        <div>
+          <h2 id="joinTitle">加入河南一品探花论坛，开始你的第一篇分享</h2>
+          <p>留下常用邮箱，我们会把注册邀请与新人指引发送到你的邮箱。你可以先在社区浏览几篇热门主题，熟悉一下河南一品探花论坛的讨论方式，再动手写下自己的第一篇内容。</p>
+        </div>
+        <div>
+          <form class="join-form" id="joinForm" novalidate>
+            <label class="sr-only" for="joinEmail">邮箱地址</label>
+            <input id="joinEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email" required>
+            <button type="submit">获取邀请</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">品</span> 河南一品探花论坛</div>
+        <p>河南一品探花论坛是面向中原地区网友的开放交流社区，聚焦同城活动、生活经验与文化见闻，欢迎每一个愿意认真表达的人。</p>
+        <p>社区倡导友善、真实、可查证的讨论，鼓励补充细节与不同观点。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">社区概览</a></li>
+          <li><a href="#topics">热门主题</a></li>
+          <li><a href="#board">社区榜单</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">注册加入</a></li>
+          <li><a href="#topics">发帖指引</a></li>
+          <li><a href="#board">社区规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#intro">社区介绍</a></li>
+          <li><a href="#news">运营动态</a></li>
+          <li><a href="#join">合作联系</a></li>
+          <li><a href="#top">隐私说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 河南一品探花论坛 保留所有权利</span>
+      <span>中原网友交流社区 · 内容由社区成员共同创作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">意见反馈</h3>
+    <p>你在浏览河南一品探花论坛时遇到的问题，可以通过下面的表单提交，我们会尽快核实处理。</p>
+    <label class="sr-only" for="reportText">反馈内容</label>
+    <textarea id="reportText" placeholder="请描述你遇到的问题，或希望改进的地方…"></textarea>
+    <div class="modal-actions">
+      <button type="button" id="reportCancel">取消</button>
+      <button type="button" class="primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"河南一品探花论坛",
+  "alternateName":"中原网友交流社区",
+  "url":"https://www.henanyipin-tanhua.example/",
+  "description":"河南一品探花论坛是面向河南本地用户的交流社区，涵盖同城活动、文化话题、生活分享与网友讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"河南一品探花论坛",
+    "areaServed":"河南省"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 工具 ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('is-active', i === idx); });
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var searchInput = document.getElementById('topicSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.innerText).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+    if(kw !== ''){
+      searchHint.textContent = '关键词「' + kw + '」共匹配到 ' + shown + ' 条河南一品探花论坛主题。';
+    } else if(currentFilter !== 'all'){
+      searchHint.textContent = '已筛选标签，共显示 ' + shown + ' 条主题。';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var debounceTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 180);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.dataset.count, 10);
+      var liked = btn.classList.toggle('is-liked');
+      n = liked ? n + 1 : n - 1;
+      numEl.dataset.count = n;
+      numEl.textContent = n;
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞该主题，感谢支持河南一品探花论坛' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* ---------- 注册表单 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请输入格式正确的邮箱地址。';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，邀请邮件将发送至 ' + v + '，请查收。';
+    joinEmail.value = '';
+    showToast('已记录你的注册意向');
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var reportText = document.getElementById('reportText');
+  document.getElementById('openReport').addEventListener('click', function(){
+    reportModal.classList.add('show');
+    reportText.focus();
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    if(reportText.value.trim().length < 5){
+      showToast('请至少填写 5 个字的问题描述');
+      return;
+    }
+    reportModal.classList.remove('show');
+    reportText.value = '';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal) reportModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') reportModal.classList.remove('show');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动处理 + 在线人数浮动 ---------- */
+  var onlineNum = document.getElementById('onlineNum');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        syncActive();
+        toTop.classList.toggle('show', window.scrollY > 420);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var onlineBase = 2486;
+  setInterval(function(){
+    onlineBase += Math.floor(Math.random() * 17) - 8;
+    if(onlineBase < 2200) onlineBase = 2200;
+    if(onlineBase > 2800) onlineBase = 2800;
+    onlineNum.textContent = onlineBase.toLocaleString('zh-CN');
+  }, 5000);
+
+})();
+</script>
+</body>
+</html>
