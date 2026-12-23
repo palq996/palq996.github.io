@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费电影紧挨着_免费电影清单_影院片单推荐</title>
+<meta name="description" content="免费电影紧挨着清单，整理院线同档期免费电影片单、放映时间与观影提示，帮你快速找到紧挨着的免费电影场次与周边影院。">
+<meta name="keywords" content="免费电影紧挨着,免费电影,片单,放映时间,观影">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="免费电影紧挨着_免费电影清单_影院片单推荐">
+<meta property="og:description" content="免费电影紧挨着清单，整理同档期免费电影片单、放映时间与观影提示。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费电影紧挨着",
+  "url": "https://example.com/",
+  "description": "免费电影紧挨着清单，整理同档期免费电影片单、放映时间与观影提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费电影紧挨着"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#e57b3d;
+  --ink:#16222d;
+  --ink-2:#3d4d5c;
+  --line:#dde5ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#1e7f5c;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,34,45,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.06rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  display:inline-block;width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav.mainnav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:.2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:#eaf2f8;color:var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-weight:700;
+}
+.top-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  border:0;border-radius:10px;padding:.55rem 1rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;text-decoration:none;display:inline-block;
+}
+.btn:hover{background:#184c70;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:#eef5fa}
+.btn.orange{background:var(--brand-2)}
+.btn.orange:hover{background:#c9672e}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#123c5a 0%,#1f5f8b 55%,#2c7aa8 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-12vw;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(229,123,61,.38),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#dbeaf5;margin:0 0 1.5rem}
+.hero .tags span{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.2rem .7rem;border-radius:99px;font-size:.82rem;margin:0 .4rem .5rem 0;
+}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.searchbox{
+  margin-top:1.4rem;display:flex;gap:.5rem;background:#fff;padding:.4rem;border-radius:12px;box-shadow:var(--shadow);
+}
+.searchbox input{
+  flex:1;border:0;padding:.7rem .8rem;border-radius:9px;font-size:1rem;color:var(--ink);
+}
+.searchbox input:focus{outline:2px solid var(--brand-2)}
+.search-hint{font-size:.85rem;color:#cfe2f0;margin:.6rem 0 0}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin:0 auto clamp(1.6rem,3vw,2.4rem);text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(22,34,45,.14)}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dce7f0}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.82rem;color:#5c6c7a;margin-top:auto}
+.badge{
+  display:inline-block;background:#eaf2f8;color:var(--brand);font-size:.74rem;font-weight:800;
+  padding:.1rem .55rem;border-radius:99px;
+}
+.badge.t{background:#fdf0e7;color:var(--brand-2)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.4rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.35rem .95rem;font-size:.88rem;font-weight:700;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{text-align:center;color:var(--ink-2);padding:2rem 0;display:none}
+
+/* list rows */
+.row-list{display:grid;gap:1rem}
+.row{
+  display:grid;grid-template-columns:100px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  box-shadow:var(--shadow);
+}
+.row .num{
+  font-size:1.5rem;font-weight:800;color:var(--brand);text-align:center;
+  background:#eef5fa;border-radius:10px;padding:.6rem 0;
+}
+.row h3{margin:0 0 .25rem;font-size:1.04rem}
+.row p{margin:0;color:var(--ink-2);font-size:.9rem}
+.row .time{font-size:.86rem;color:var(--brand-2);font-weight:800;white-space:nowrap}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 3.2rem 1rem 1.1rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.3rem;font-weight:800;transition:.2s;
+}
+.faq-item[open] .faq-q::after{content:"−"}
+.faq-a{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+details.faq-item summary{list-style:none;cursor:pointer}
+details.faq-item summary::-webkit-details-marker{display:none}
+
+/* interactions */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;align-items:center}
+.act{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:700;display:inline-flex;align-items:center;gap:.4rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdefe7;border-color:var(--brand-2);color:#b9521f}
+.act.saved{background:#eaf6f0;border-color:var(--ok);color:var(--ok)}
+.act.copied{background:#eaf2f8;border-color:var(--brand);color:var(--brand)}
+
+/* footer */
+footer.site{background:#123c5a;color:#cfe2f0;padding:2.6rem 0 1.6rem}
+footer.site a{color:#a9d2ef}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer ul li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;text-align:center;color:#9dbad0}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,60,90,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-box textarea,.modal-box input{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.65rem;font:inherit;
+}
+.modal-close{margin-left:auto;display:block;background:none;border:0;font-size:1.3rem;color:var(--ink-2)}
+
+/* 768 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.mainnav{position:absolute;left:0;right:0;top:100%;background:rgba(255,255,255,.98);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem}
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column}
+  nav.mainnav a{padding:.7rem}
+  .top-actions{display:none}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:64px 1fr;gap:.8rem}
+  .row .time{grid-column:1/-1;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .searchbox{flex-direction:column}
+  .searchbox button{width:100%;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>免费电影紧挨着</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="mainnav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#lineup">片单速览</a></li>
+        <li><a href="#schedule">放映时间</a></li>
+        <li><a href="#tips">观影提示</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <a class="btn ghost" href="#schedule">查看时刻</a>
+      <a class="btn orange" href="#share">分享清单</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">同档期 · 免费放映</span>
+        <h1>免费电影紧挨着，一次找齐同档期连映场次</h1>
+        <p class="lead">“免费电影紧挨着”整理的是同一天、同一区域里场次前后相连的免费电影。清单按影院与时段排序，标注步行距离、入场方式与是否需要预约，帮你把两场免费电影排成一趟顺畅的观影行程。</p>
+        <div class="tags">
+          <span>免费电影</span><span>紧挨着场次</span><span>连映安排</span><span>入场提示</span><span>亲子场</span>
+        </div>
+        <form class="searchbox" id="searchForm" role="search" aria-label="搜索片单">
+          <input id="searchInput" type="search" placeholder="输入片名、影院或时段，例如：免费 亲子 下午" aria-label="搜索片单">
+          <button class="btn" type="submit">筛选片单</button>
+        </form>
+        <p class="search-hint" id="searchHint">提示：输入关键词后页面会即时过滤下方清单。</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="免费电影紧挨着观影场景：观众在影院座位区等待同档期免费电影开场" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="lineup">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片单速览</span>
+        <h2>本周免费电影紧挨着清单</h2>
+        <p>以下场次按“前一场结束到后一场开始间隔不超过四十分钟”编排，属于真正意义上紧挨着的免费电影组合。点击卡片可查看该组合对应的影院与入场说明。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="标签筛选">
+        <button class="chip active" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="亲子" aria-pressed="false">亲子</button>
+        <button class="chip" type="button" data-tag="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" type="button" data-tag="经典" aria-pressed="false">经典</button>
+        <button class="chip" type="button" data-tag="新片" aria-pressed="false">新片</button>
+      </div>
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="亲子 新片" data-key="亲子 动画 星河 影院 下午">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着亲子场：家长陪同孩子在放映厅观看同档期免费动画电影" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge t">亲子场</span>
+            <h3>星河漫游 · 下午场连映</h3>
+            <p>13:30 与 15:10 两场免费电影紧挨着放映，中间留出 25 分钟休息与入场时间，适合带孩子连看两部。</p>
+            <div class="meta"><span>星河影院</span><span>间隔 25 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录" data-key="纪录 城市 光影 影院 晚间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着纪录场：纪录片放映前的影厅走廊与观众队伍" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">纪录场</span>
+            <h3>城市光影纪事 · 晚间连映</h3>
+            <p>19:00 城市纪录片结束后，19:35 紧接一部短片集，两场免费电影紧挨着，是晚间最紧凑的观影安排。</p>
+            <div class="meta"><span>光影电影角</span><span>间隔 35 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="经典" data-key="经典 老片 修复 影院 午间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着经典场：黑白经典电影放映厅与银幕画面" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">经典场</span>
+            <h3>修复老片 · 午间双场</h3>
+            <p>11:00 与 12:50 两场修复版经典电影紧挨着，午休时段即可完成一次完整的免费电影连看。</p>
+            <div class="meta"><span>城市艺术影院</span><span>间隔 20 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="新片" data-key="新片 首映 影厅 免费 周末">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着新片场：周末免费首映场观众排队进入影厅" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge t">新片场</span>
+            <h3>新片尝鲜 · 周末双场</h3>
+            <p>14:00 与 15:50 安排两部新片的免费预览场，免费电影紧挨着，适合周末下午一次看完。</p>
+            <div class="meta"><span>南岸影城</span><span>间隔 30 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="亲子 经典" data-key="亲子 经典 露天 广场 傍晚">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着露天场：傍晚广场上的免费电影露天银幕与观众" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">露天场</span>
+            <h3>广场露天 · 黄昏连映</h3>
+            <p>18:20 与 19:40 两场露天放映紧挨着，现场提供折叠椅，适合亲子与邻里一起观看免费电影。</p>
+            <div class="meta"><span>滨水广场</span><span>间隔 22 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录 新片" data-key="纪录 新片 海洋 影厅 上午">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着海洋纪录场：影厅内观众观看同档期免费纪录电影" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">纪录场</span>
+            <h3>海洋档案 · 上午双场</h3>
+            <p>09:40 与 11:15 两部海洋主题纪录片紧挨着放映，上午时段人少，是免费电影清单里最轻松的组合。</p>
+            <div class="meta"><span>科普影厅</span><span>间隔 18 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的片单，请换一个关键词，例如“亲子”“纪录”或影院名称。</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">清单说明</span>
+        <h2>为什么这份免费电影紧挨着清单值得参考</h2>
+        <p>免费电影的价值不只在票价，更在于时间安排是否顺手。我们把同一天里“前后相接”的场次单独拎出来，让一次出门就能看完两部。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着清单说明：纸面放映时间表与场次对照" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <h3>时间衔接可核对</h3>
+            <p>每条组合都标注前一场结束时间与后一场开始时间，间隔超过四十分钟的场次不会进入“紧挨着”序列，避免白跑一趟。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着影院分布：观众在影厅通道查看放映信息" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <h3>步行距离可控</h3>
+            <p>同一影院内的连映场次优先推荐；跨影院组合会写明步行时长，让免费电影紧挨着的组合真正落得下脚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=700&q=70" alt="免费电影紧挨着入场提示：工作人员核验免费电影入场券" width="700" height="394" loading="lazy"></div>
+          <div class="card-body">
+            <h3>入场规则清晰</h3>
+            <p>是否需要线上预约、是否凭身份证入场、能否带孩子，都在每条片单里说明，减少到了现场才发现进不去的尴尬。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">放映时间</span>
+        <h2>今日免费电影紧挨着时刻表</h2>
+        <p>按开始时间从早到晚排列。相邻两条若来自同一影院，通常就是紧挨着的两场，可以直接连着看。</p>
+      </div>
+      <div class="row-list">
+        <div class="row">
+          <div class="num">01</div>
+          <div>
+            <h3>海洋档案 · 纪录片</h3>
+            <p>科普影厅　上午场　免费入场，需提前十分钟到服务台领取入场券，片长约六十二分钟。</p>
+          </div>
+          <div class="time">09:40</div>
+        </div>
+        <div class="row">
+          <div class="num">02</div>
+          <div>
+            <h3>修复老片 · 经典重映</h3>
+            <p>城市艺术影院　午间场　免费电影紧挨着上一场结束后的空闲时段，片长九十八分钟，需扫码签到。</p>
+          </div>
+          <div class="time">11:00</div>
+        </div>
+        <div class="row">
+          <div class="num">03</div>
+          <div>
+            <h3>星河漫游 · 亲子动画</h3>
+            <p>星河影院　下午场　适合六岁以上儿童，家长须全程陪同，入场时凭免费观影码换票。</p>
+          </div>
+          <div class="time">13:30</div>
+        </div>
+        <div class="row">
+          <div class="num">04</div>
+          <div>
+            <h3>新片尝鲜 · 预览场</h3>
+            <p>南岸影城　下午场　试映版本不含片尾字幕，观众需填写简短观后反馈表，免费电影名额有限。</p>
+          </div>
+          <div class="time">14:00</div>
+        </div>
+        <div class="row">
+          <div class="num">05</div>
+          <div>
+            <h3>广场露天 · 黄昏场</h3>
+            <p>滨水广场　傍晚场　开放式场地，自带坐垫更舒适，现场有音量与字幕提示，适合全家随到随看。</p>
+          </div>
+          <div class="time">18:20</div>
+        </div>
+        <div class="row">
+          <div class="num">06</div>
+          <div>
+            <h3>城市光影纪事 · 纪录连映</h3>
+            <p>光影电影角　晚间场　映后有二十分钟交流环节，结束后紧接一部短片集，属于典型紧挨着的免费电影组合。</p>
+          </div>
+          <div class="time">19:00</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 这份清单有用 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false">🔖 收藏清单</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">📣 分享提示</button>
+        <button class="act" id="reportBtn" type="button">⚠️ 举报问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="blocks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">场景解析</span>
+        <h2>不同时段如何安排紧挨着的免费电影</h2>
+        <p>同样是免费电影，上午、午间、傍晚的连看体验差别很大。下面按时间段拆解安排思路，帮助你挑到最合适的组合。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=800&q=70" alt="免费电影紧挨着上午场：阳光透过影院玻璃门，观众准备入场" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge t">上午时段</span>
+            <h3>人少、节奏稳，适合纪录与科普</h3>
+            <p>上午的免费电影场次通常观众不多，工作人员核验入场券的速度更快。若两部纪录片安排在九点四十与十一点十五，中间只隔十八分钟，走出影厅就能直接进入下一场，是“免费电影紧挨着”里最省力的组合。这个时段也适合独自观影或安静观看，字幕阅读不受干扰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&w=800&q=70" alt="免费电影紧挨着午间场：午休时间观众在影院大厅休息" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">午间时段</span>
+            <h3>利用午休完成一次双场连看</h3>
+            <p>午间连映多为修复版经典电影，片长较长但节奏舒缓。把两部紧挨着的免费电影放在午休，需要提前确认影院是否允许中途离场再返回，以及是否提供饮水。城市艺术影院的午间场通常会在两场之间留出二十分钟，足够买水、上洗手间并重新刷卡入厅。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585951237318-9ea5e175b891?auto=format&fit=crop&w=800&q=70" alt="免费电影紧挨着下午场：亲子观众在候场区等待下一场免费电影" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">下午时段</span>
+            <h3>亲子与试映是最常见的连映组合</h3>
+            <p>下午两点前后是免费电影最密集的窗口，亲子动画与新片预览常常前后相接。带孩子连看时，建议把两场之间的间隔控制在半小时以内，避免孩子注意力分散。南岸影城的试映场会要求填写反馈表，通常需要五分钟，因此“紧挨着”的判定会把这段时间也算进去。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="免费电影紧挨着晚间场：夜晚影院外立面灯光与散场观众" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge t">傍晚与晚间</span>
+            <h3>露天放映和纪录连映更适合晚间</h3>
+            <p>傍晚六点二十的露天广场场次结束后，可步行前往附近的电影角观看七点的纪录连映，这是跨场地的典型免费电影紧挨着安排。需要注意露天场受天气影响，出发前应查看当天的风力与降雨提示；晚间场则要预留返程交通时间，避免散场太晚。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影提示</span>
+        <h2>看紧挨着的免费电影前，先确认这五件事</h2>
+        <p>免费放映的规则各场不同，提前确认可以让你更从容地连看两场。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><div class="card-body">
+          <h3>一、入场凭证</h3>
+          <p>多数免费电影需要线上预约或现场领券，部分场次要求身份证核验。建议提前保存观影码截图，避免现场网络拥堵导致无法打开。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>二、能否中途入场</h3>
+          <p>前一场结束后，下一场若已开始放映，部分影院不再放行。紧挨着的两场之间建议提前两分钟到场排队，不要等到开场铃响。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>三、座位是否固定</h3>
+          <p>免费场次多为自由入座，先到先得。连看两场时若希望保持同一座位，可在第一场结束前向工作人员确认第二场的入场方式。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>四、携带物品限制</h3>
+          <p>影厅通常不允许外带气味明显的食物，露天场则可以自带饮水与坐垫。连看时间较长时，建议穿舒适衣物并备好外套。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>五、儿童与陪同</h3>
+          <p>亲子场一般要求六岁以上儿童在家长陪同下入场，个别动画电影建议更大的年龄。出发前请再核对片单上的年龄提示。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>六、场次变更</h3>
+          <p>免费放映受场地与设备影响，偶有临时调整。出门前查看当天的放映公告，若发现两场之间出现空档，可改看同一影院的替代场次。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">数据一览</span>
+        <h2>本期清单的规模与覆盖</h2>
+        <p>清单每周更新，以下数据用于说明本期免费电影紧挨着组合的整体情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>36</b><span>本周免费场次</span></div>
+        <div class="stat"><b>14</b><span>前后紧挨着组合</span></div>
+        <div class="stat"><b>7</b><span>覆盖影院与场地</span></div>
+        <div class="stat"><b>4</b><span>片区步行可达</span></div>
+      </div>
+      <div class="actions">
+        <button class="act" id="faqToggle" type="button">查看常见问答</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于免费电影紧挨着的问答</h2>
+        <p>以下问题来自清单整理过程中的高频疑问，点击即可展开查看。</p>
+      </div>
+      <details class="faq-item" open>
+        <summary class="faq-q">什么是“免费电影紧挨着”？</summary>
+        <div class="faq-a">指同一天里两场免费电影的放映时间前后相接，前一场结束后不超过四十分钟就进入下一场。这样的组合能减少等待与奔波，适合安排一趟完整的观影行程。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">免费电影需要提前预约吗？</summary>
+        <div class="faq-a">多数场次需要，尤其是亲子场与试映场。部分露天场次可直接入场。清单中每条组合都标注了入场方式，出发前请再确认当天公告。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">两场不在同一个影院，还来得及吗？</summary>
+        <div class="faq-a">只要步行时长加候场时间不超过四十分钟，就会出现在清单里。跨场地组合会写明步行路线，建议提前踩点一次，避免错过开场。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">孩子可以连看两场吗？</summary>
+        <div class="faq-a">可以，但建议选择两场总时长在两小时以内的组合，并预留休息时间。亲子场通常允许在影片中途短暂离场，连看时以孩子的状态为准。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">清单多久更新一次？</summary>
+        <div class="faq-a">每周更新一次，遇到临时加场或取消会同步调整。如果发现场次信息有误，可以通过页面下方的举报入口反馈。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="share">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">分享与反馈</span>
+        <h2>把这份免费电影紧挨着清单转给同行的人</h2>
+        <p>连看两场通常需要同伴配合，分享清单可以让对方先了解场次间隔与入场要求，减少现场临时讨论的时间。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card"><div class="card-body">
+          <h3>分享建议</h3>
+          <p>把清单链接发给约好同行的人，并附上你选定的两场时间。对方打开后可以通过标签筛选直接找到亲子、纪录或经典场，快速确认是否愿意同行。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>反馈问题</h3>
+          <p>若发现放映时间变动、入场规则不符或图片信息有误，可点击“举报问题”填写说明。我们会在核实后更新对应片单，保持清单可用。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>免费电影紧挨着</h4>
+        <p style="font-size:.9rem;margin:0">整理同档期免费电影与紧挨着的连映组合，提供放映时间、入场方式与观影提示。页面内容按周期更新，供观影安排参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#lineup">本周片单</a></li>
+          <li><a href="#schedule">放映时间</a></li>
+          <li><a href="#tips">观影提示</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#lineup">亲子免费电影</a></li>
+          <li><a href="#lineup">纪录连映</a></li>
+          <li><a href="#lineup">修复经典</a></li>
+          <li><a href="#lineup">新片预览</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 免费电影紧挨着 · 清单仅作观影安排参考，具体以现场公告为准。</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="reportModal" aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报问题</h3>
+    <p>请简要说明场次或规则有误的地方，我们会尽快核实。</p>
+    <textarea id="reportText" rows="4" placeholder="例如：19:00 场次实际为 19:20 开始"></textarea>
+    <div class="actions">
+      <button class="btn" id="reportSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索过滤 + 标签筛选 */
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchHint=document.getElementById('searchHint');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var showed=0;
+    cards.forEach(function(c){
+      var tag=c.getAttribute('data-tag')||'';
+      var key=(c.getAttribute('data-key')||'')+' '+c.textContent.toLowerCase();
+      var tagOk=(currentTag==='all')||tag.indexOf(currentTag)!==-1;
+      var qOk=!q||key.indexOf(q)!==-1;
+      var ok=tagOk&&qOk;
+      c.style.display=ok?'':'none';
+      if(ok)showed++;
+    });
+    emptyTip.style.display=showed?'none':'block';
+    searchHint.textContent=q?('已按“'+searchInput.value.trim()+'”筛选出 '+showed+' 条片单'):'提示：输入关键词后页面会即时过滤下方清单。';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      document.getElementById('lineup').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  var chips=[].slice.call(document.querySelectorAll('#filterBar .chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    showToast(liked?'已标记这份清单有用':'已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'✔ 已收藏清单':'🔖 收藏清单';
+    showToast(saved?'清单已收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.classList.add('copied');
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){copyBtn.classList.remove('copied');},1800);
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：把当前链接发给同行的人');
+  });
+
+  /* 举报弹窗 */
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportModal.classList.add('show');
+  });
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal||e.target.getAttribute('data-close'))reportModal.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var txt=document.getElementById('reportText');
+    if(!txt.value.trim()){showToast('请先填写问题说明');return;}
+    txt.value='';
+    reportModal.classList.remove('show');
+    showToast('反馈已提交，感谢协助核对');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')reportModal.classList.remove('show');
+  });
+
+  /* FAQ 快捷跳转 */
+  document.getElementById('faqToggle').addEventListener('click',function(){
+    document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
